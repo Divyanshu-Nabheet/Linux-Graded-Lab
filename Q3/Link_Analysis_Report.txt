@@ -1,0 +1,39 @@
+File System and Link Analysis Report
+
+Student Name: Divyanshu Nabheet
+Roll Number: 2025eb01224
+
+-----------------------------------------
+1. Inode Numbers Analysis
+-----------------------------------------
+Using the 'ls -li' command, I observed the inode numbers. The original.txt file and hardlink.txt shared the exact same inode number. However, the symlink.txt file was assigned a completely different and unique inode number.
+
+-----------------------------------------
+2. Hard Link vs. Symbolic Link
+-----------------------------------------
+Hard Link:
+- Shares the same inode as the original file.
+- Points directly to the actual data on the hard drive.
+- Behaves like a mirror copy.
+
+Symbolic (Soft) Link:
+- Has its own unique inode.
+- Stores only a text path reference to the original file.
+- Behaves like a normal Windows shortcut.
+
+-----------------------------------------
+3. Effect of Deleting the Original File
+-----------------------------------------
+After deleting 'original.txt' using the 'rm' command:
+- The Hard Link (hardlink.txt) continued to work perfectly and displayed the file data.
+- The Symbolic Link (symlink.txt) became broken/orphaned and returned a "No such file" error when I tried to read it.
+
+-----------------------------------------
+4. Metadata Collected
+-----------------------------------------
+The 'stat' command revealed detailed metadata. It showed that the hard link's link count increased to 2, while the symbolic link showed it was specifically pointing to the original file path.
+
+-----------------------------------------
+5. Conclusion
+-----------------------------------------
+Hard links are direct pointers to physical data blocks, ensuring data survives even if the original filename is removed. Symbolic links are path-based pointers that immediately break if the target file is deleted or moved.

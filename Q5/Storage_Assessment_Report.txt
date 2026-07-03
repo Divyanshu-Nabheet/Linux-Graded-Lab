@@ -1,0 +1,36 @@
+Storage Health Assessment Report
+
+Student Name: Divyanshu Nabheet
+Roll Number: 2025eb01224
+
+-----------------------------------------
+1. Available Storage Devices
+-----------------------------------------
+Using the 'lsblk' command, I checked the block devices. The output listed the primary storage drives and their partitions, verifying that the hardware is properly connected and recognized by the system.
+
+-----------------------------------------
+2. Mounted File Systems
+-----------------------------------------
+The 'df -h' command provided a human-readable summary of mounted file systems. I observed the total size, used space, and available space for all mounts, ensuring no critical partitions are completely full.
+
+-----------------------------------------
+3. Disk Usage Statistics
+-----------------------------------------
+By running 'du -sh ~', I calculated the total disk space consumed by my specific home directory. This helps in tracking user-level storage consumption and finding large hidden data.
+
+-----------------------------------------
+4. Inode Utilization
+-----------------------------------------
+The 'df -i' command displayed the inode usage. Inodes represent the number of files the system can hold. The output confirmed that there are plenty of free inodes available, meaning the system won't throw a "disk full" error due to too many small files.
+
+-----------------------------------------
+5. Storage Health Observations
+-----------------------------------------
+Based on the gathered data, the overall storage health is excellent. The primary partitions have sufficient free space, the home directory usage is minimal, and inode utilization is well within safe limits. The system is fully ready to deploy the new application server.
+
+-----------------------------------------
+6. Recommendations
+-----------------------------------------
+- Regularly monitor the `/` (root) partition using automated scripts.
+- Archive or compress old log files to save space.
+- Set up alerts if disk usage or inode utilization crosses the 80% threshold.

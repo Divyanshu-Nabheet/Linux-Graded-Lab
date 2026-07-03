@@ -1,0 +1,41 @@
+Secure Project Workspace Setup Report
+
+Student Name: Divyanshu Nabheet
+Roll Number: 2025eb01224
+
+-----------------------------------------
+1. Directory Structure Created
+-----------------------------------------
+ProjectWorkspace
+ ├── Documents
+ └── Reports
+
+-----------------------------------------
+2. Permissions Before Modification
+-----------------------------------------
+drwxr-xr-x (Owner has full access, Group and Others can only read and execute).
+Default permissions were automatically assigned by the system upon creation.
+
+-----------------------------------------
+3. Permissions After Modification
+-----------------------------------------
+drwx------ (Changed using 'chmod 700')
+Owner: Read, Write, Execute
+Group: No Permission
+Others: No Permission
+
+-----------------------------------------
+4. Ownership Details
+-----------------------------------------
+Owner: divyanshu_nabheet
+Group: divyanshu_nabheet
+
+-----------------------------------------
+5. Umask Value Used
+-----------------------------------------
+0022
+
+-----------------------------------------
+6. Explanation of Protection
+-----------------------------------------
+By applying 'chmod 700', all permissions for 'Group' and 'Others' were completely removed. Now, only the owner (divyanshu_nabheet) has the authority to view, modify, or run files inside this workspace. This fully secures the project data from unauthorized access.

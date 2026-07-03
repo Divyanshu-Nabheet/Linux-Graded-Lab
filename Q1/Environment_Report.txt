@@ -1,0 +1,40 @@
+Linux Environment Verification Report
+
+Student Name: Divyanshu Nabheet
+Roll Number: 2025eb01224
+
+-----------------------------------------
+1. Username and Groups
+-----------------------------------------
+Username:
+divyanshu_nabheet
+
+Groups:
+uid=1000(divyanshu_nabheet) gid=1000(divyanshu_nabheet) groups=1000(divyanshu_nabheet)
+
+-----------------------------------------
+2. Current Shell
+-----------------------------------------
+/bin/bash
+
+-----------------------------------------
+3. Current Working Directory
+-----------------------------------------
+/home/divyanshu_nabheet/CLI-Graded-Assignment/Q1
+
+-----------------------------------------
+4. Files and Directories
+-----------------------------------------
+drwxr-xr-x 2 divyanshu_nabheet divyanshu_nabheet 4096 Jul  3 09:40 .
+drwxr-xr-x 3 divyanshu_nabheet divyanshu_nabheet 4096 Jul  3 09:30 ..
+
+-----------------------------------------
+5. Network Connectivity
+-----------------------------------------
+4 packets transmitted, 4 received, 0% packet loss.
+Internet connectivity successfully verified via ping google.com.
+
+-----------------------------------------
+Conclusion
+-----------------------------------------
+The Linux environment was successfully verified. The username, group memberships, current shell, working directory, workspace contents, and network connectivity were confirmed. The system is properly configured and ready.

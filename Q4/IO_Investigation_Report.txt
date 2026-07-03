@@ -1,0 +1,33 @@
+File Access and I/O Investigation Report
+
+Student Name: Divyanshu Nabheet
+Roll Number: 2025eb01224
+
+-----------------------------------------
+1. Open Files Identified
+-----------------------------------------
+By running the 'lsof' command, I observed the list of actively open files and the background processes using them. This helps in identifying which applications might be causing logging or memory issues.
+
+-----------------------------------------
+2. File Descriptor Observations
+-----------------------------------------
+Inspecting the '/proc/self/fd' directory successfully revealed the active file descriptors for my current process. I observed the standard Linux file descriptors: 
+0 (Standard Input / stdin)
+1 (Standard Output / stdout)
+2 (Standard Error / stderr)
+
+-----------------------------------------
+3. Output and Error Redirection Results
+-----------------------------------------
+Standard Output (>): I successfully redirected a regular string into 'output.txt'. The 'cat' command confirmed the text was properly logged.
+Standard Error (2>): I intentionally caused an error by listing a non-existent file and used '2>' to redirect that specific error message into 'error.txt'. This cleanly separated normal output from system errors.
+
+-----------------------------------------
+4. Resource Limits Observed
+-----------------------------------------
+The 'ulimit -a' command displayed the current system limitations. Key observations included limits on max locked memory, max open files, and maximum process size, which are crucial for preventing an application from crashing the system.
+
+-----------------------------------------
+5. Explanation of Linux File I/O
+-----------------------------------------
+Linux manages File Input/Output by treating everything as a file, including hardware devices. It uses File Descriptors (integers like 0, 1, and 2) to track and route data streams. Redirection operators (like > and 2>) allow administrators to efficiently route these data streams into specific log files for monitoring and troubleshooting.
